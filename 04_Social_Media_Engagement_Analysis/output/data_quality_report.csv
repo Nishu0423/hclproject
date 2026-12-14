@@ -1,0 +1,5 @@
+check,value
+raw_rows,901
+clean_rows,900
+removed_rows,1
+duplicate_key_count,1
